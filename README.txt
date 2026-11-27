@@ -10,8 +10,8 @@ Preview:
 Files:
 - index.html: complete responsive website draft
 - assets/green-surge-solution-logo.png: professional logo lockup built from the original emblem embedded in your Correct Logo quotation PDF, with your official company name and tagline
-- assets/whatsapp-qr.png: replace with your WhatsApp QR image, cropped to the QR itself
-- assets/wechat-qr.png: replace with your WeChat QR image, cropped to the QR itself
+- assets/whatsapp-qr.png: WhatsApp QR image supplied earlier and included
+- assets/wechat-qr.png: WeChat QR image supplied earlier and included
 
 Images:
 The business photos load from Unsplash, so an internet connection is needed to display them. The selected photo references feature East Asian business professionals.
@@ -28,7 +28,7 @@ GREEN SURGE SOLUTION
 ROC No. 202603256009 (003894224-H)
 12B, Lorong Kasawari 4B, Taman Eng Ann, 41150 Klang, Selangor, Malaysia
 +60 12-962 5136
-ps.labour888@gmail.com
+greensurgesolution@gmail.com
 
 This is a front-end preview draft. The enquiry form opens WhatsApp; it does not store submissions in a database.
 
