@@ -1,0 +1,1 @@
+Add your cropped WhatsApp QR as whatsapp-qr.png and WeChat QR as wechat-qr.png in this folder.
